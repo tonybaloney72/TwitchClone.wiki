@@ -1,4 +1,4 @@
-Switch, a Twitch clone, is a social media application that allows users to publicly stream content for viewers to follow and chat.
+Switch (I think I want to use a different name), a Twitch clone, is a social media application that allows users to publicly stream content for viewers to follow and chat.
 
 ### 1. Hosting on Heroku (Date)
 
