@@ -1,30 +1,30 @@
-Switch, a Twitch clone, is a social media application that allows users to publicly share short snippets of text that can be viewed and liked by other users.
+Switch, a Twitch clone, is a social media application that allows users to publicly stream content for viewers to follow and chat.
 
-1. Hosting on Heroku (Date)
+### 1. Hosting on Heroku (Date)
 
-2. New account creation, login, and guest/demo login (Date, est time of completion)
+### 2. New account creation, login, and guest/demo login (Date, est time of completion)
 
     Users can sign up, sign in, log out
 
     Users can use a demo login to try the site
     Users can't use certain features without logging in (follow users/live chat)
 
-3. Live Chat (Date, est time of completion)
+### 3. Live Chat (Date, est time of completion)
 
     Logged in users can use chat
 
-4. Follows (Date, est time of completion)
+### 4. Follows (Date, est time of completion)
 
     Logged in users can 'follow' users
     The follow count is displayed for each user
 
-5. Dashboard and Profile (Date, est time of completion)
+### 5. Dashboard and Profile (Date, est time of completion)
 
     Users have a page to edit user information
     Users have a public profile to stream
 
-6. Search Users (Date, est time of completion)
+### 6. Search Users (Date, est time of completion)
 
     Users can search for other users through text to visit their stream
 
-7. Production README (Date, est time of completion)
+### 7. Production README (Date, est time of completion)
