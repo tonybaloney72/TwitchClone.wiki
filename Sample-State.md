@@ -1,3 +1,4 @@
+```json
 {
     entities: {
         users: {
@@ -58,4 +59,5 @@
         loginAttempt: ["Incorrect username/password combination"]
     }
     session: { currentUserId: 1 }
-}   
+}
+```
