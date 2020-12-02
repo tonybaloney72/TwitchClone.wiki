@@ -34,3 +34,13 @@
 * `user_id` references `users`
 * `channel_id` references `channel`
 * index on `[:channel_id, :user_id], unique: true`
+
+# `clips`
+| column name  | data type | details                        |
+|--------------|-----------|--------------------------------|
+| `id`         | integer   | not null, primary key          |
+| `channel_id` | integer   | not null, indexed, foreign key |
+| `category`   | string    | not null                       |
+| `title`      | string    | not null                       |
+| `created_at` | datetime  | not null                       |
+| `updated_at` | datetime  | not null                       |
