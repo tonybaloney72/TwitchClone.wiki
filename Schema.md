@@ -44,3 +44,5 @@
 | `title`      | string    | not null                       |
 | `created_at` | datetime  | not null                       |
 | `updated_at` | datetime  | not null                       |
+* indexed on `channel_id`
+* `channel_id` references `channel`
