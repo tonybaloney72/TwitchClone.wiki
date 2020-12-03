@@ -15,7 +15,6 @@
 | column name  | data type | details                        |
 |--------------|-----------|--------------------------------|
 | `id`         | integer   | not null, primary key          |
-| `followers`  | integer   | not null                       |
 | `streaming`  | boolean   | not null                       |
 | `user_id`    | string    | not null, indexed, foreign key |
 | `created_at` | datetime  | not null                       |
