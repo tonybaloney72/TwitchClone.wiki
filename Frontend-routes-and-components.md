@@ -1,1 +1,3 @@
-Placeholder
+# Frontend Routes
+* `/`
+   - Splash
