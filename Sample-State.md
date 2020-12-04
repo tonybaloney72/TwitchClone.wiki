@@ -55,7 +55,7 @@
             1: {
                 id: 1,
                 message: 'pog kappa twitch chat general stuff',
-                user_id: 2
+                userId: 2
             }
             2: {
                 id: 2,
