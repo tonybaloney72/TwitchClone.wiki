@@ -5,13 +5,13 @@
   - `SessionForm`
 * `/signup`
   - `SessionForm`
-* `/:username` - this may be channelname? ex: www.twitch.tv/savjz
+* `/:userid`
   - `LiveChat`
   - `LiveStream`
-* `/:username/clips` - may rename this 'videos' later?
+* `/:userId/clips` - may rename this 'videos' later?
   - `Clips`
     - `ClipItems`
-* `/:username/clips/:clipname`
+* `/:userId/clips/:clipId`
   - `ClipItem`
 * `/settings`
   - `DashboardProfile`
