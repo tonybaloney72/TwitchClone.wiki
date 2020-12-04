@@ -11,9 +11,12 @@ Switch (I think I want to use a different name), a Twitch clone, is a social med
 ### 3. Upload video Clips (Date, 2 days)
 
 * Upload videos
+* Remove videos
 
 ### 4. Messaging (Date, 2 days)
-* I'm not quite sure what I need to put here 
+* users can view messages
+* users can create messages when logged in
+* users cannot create messages if logged out
 
 ### 5. Live Chat (Date, 2 days)
 
