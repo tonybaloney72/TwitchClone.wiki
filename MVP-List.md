@@ -8,10 +8,9 @@ Switch (I think I want to use a different name), a Twitch clone, is a social med
 * Users can use a demo login to try the site
 * Users can't use certain features without logging in (follow users/live chat)
 
-### 3. Livestream / Upload Clips (Date, 2 days)
+### 3. Upload video Clips (Date, 2 days)
 
 * Upload videos
-* Livestream accessing camera/microphone
 
 ### 4. Messaging (Date, 2 days)
 * I'm not quite sure what I need to put here 
@@ -29,3 +28,8 @@ Switch (I think I want to use a different name), a Twitch clone, is a social med
 * Users can upload video clips
 
 ### 7. Production README (Date, .5 days)
+
+### Bonus
+
+* Livestream videos
+* follows
