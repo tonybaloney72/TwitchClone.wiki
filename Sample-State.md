@@ -60,7 +60,7 @@
             2: {
                 id: 2,
                 message: 'kekw',
-                user_id: 1
+                userId: 1
             }
         }
     ui: {
