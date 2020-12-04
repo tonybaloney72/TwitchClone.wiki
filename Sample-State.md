@@ -51,6 +51,18 @@
                 title: 'crazy_moment'
             }
         }
+        messages: {
+            1: {
+                id: 1,
+                message: 'pog kappa twitch chat general stuff',
+                user_id: 2
+            }
+            2: {
+                id: 2,
+                message: 'kekw',
+                user_id: 1
+            }
+        }
     ui: {
         modal: true/false,
         darkMode: true/true
