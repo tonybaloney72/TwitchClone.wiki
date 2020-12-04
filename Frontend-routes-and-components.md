@@ -11,7 +11,7 @@
 * `/:username/clips` - may rename this 'videos' later?
   - `Clips`
     - `ClipItems`
-* `/:username/clips/:clipname
+* `/:username/clips/:clipname`
   - `ClipItem`
 * `/settings`
   - `DashboardProfile`
