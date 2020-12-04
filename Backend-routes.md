@@ -18,6 +18,7 @@
 * `POST /api/follows/:username` - follow a channel
 * `DELETE /api/follow/:username` - unfollow a channel
 
-### `livechat`
-* not sure what to put here
+### `messages`
+* `GET /api/messages/` - get messages for chat
+* `POST /api/messages/` - send a message to chat
 
