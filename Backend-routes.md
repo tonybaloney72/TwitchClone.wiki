@@ -12,6 +12,7 @@
 
 ### `clips`
 * `GET /api/clips` - return clips specific to channel
+* `POST /api/clips` - upload clips to specific channel
 * `GET /api/clips/:clip_id` - return clip
 
 ### `follows`
