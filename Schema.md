@@ -50,7 +50,7 @@
 | column name  | data type | details                        |
 |--------------|-----------|--------------------------------|
 | `id`         | integer   | not null, primary key          |
-| `message`    | text      | not null                       |
+| `body`       | text      | not null                       |
 | `user_id`    | string    | not null, indexed, foreign key |
 | `created_at` | datetime  | not null                       |
 | `updated_at` | datetime  | not null                       |
