@@ -54,13 +54,15 @@
         messages: {
             1: {
                 id: 1,
-                message: 'pog kappa twitch chat general stuff',
-                userId: 2
+                body: 'pog kappa twitch chat general stuff',
+                userId: 2,
+                clipId: 1
             }
             2: {
                 id: 2,
-                message: 'kekw',
-                userId: 1
+                body: 'kekw',
+                userId: 1,
+                clipId: 1
             }
         }
     ui: {
