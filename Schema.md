@@ -52,6 +52,8 @@
 | `id`         | integer   | not null, primary key          |
 | `body`       | text      | not null                       |
 | `user_id`    | string    | not null, indexed, foreign key |
+| `clip_id`    | string    | not null, indexed, foreign key |
 | `created_at` | datetime  | not null                       |
 | `updated_at` | datetime  | not null                       |
 * `user_id` references `users`
+* `clip_id` references `clip`
