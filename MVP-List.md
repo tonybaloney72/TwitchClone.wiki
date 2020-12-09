@@ -2,7 +2,7 @@ Switch (I think I want to use a different name), a Twitch clone, is a social med
 
 ### 1. Hosting on Heroku (Date)
 
-### 2. New account creation, login, and guest/demo login (Date, 1 day)
+### 2. New account creation, login, and guest/demo login (12/7/2020, 2 days)
 
 * Users can sign up, sign in, log out
 * Users can use a demo login to try the site
